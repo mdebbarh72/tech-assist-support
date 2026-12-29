@@ -9,3 +9,5 @@ sentence-transformers
 numpy
 chromadb
 alembic
+langchain-openai
+python-detenv
