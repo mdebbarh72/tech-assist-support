@@ -1,0 +1,10 @@
+pymupdf
+langchain-text-splitters
+fastapi
+uvicorn
+sqlalchemy 
+psycopg[binary]
+pwdlib[argon2]
+sentence-transformers
+numpy
+chromadb
