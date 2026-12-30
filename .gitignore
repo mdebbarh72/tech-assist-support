@@ -12,3 +12,6 @@ wheels/
 .env
 .env.*
 !.env.example
+
+src/tech_assist_rag/app/core/config.py
+
